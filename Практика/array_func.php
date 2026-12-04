@@ -12,4 +12,6 @@ var_dump(array_flip($nums
 ));
 ?>
 <h2>поиск элемента-array_search</h2>
-
+<?php
+echo array_search(8, $res);
+?>
