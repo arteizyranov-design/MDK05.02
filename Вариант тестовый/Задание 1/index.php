@@ -25,3 +25,4 @@ function palindrom($str) {
 $str = "level";
 echo $str . " — ";
 var_dump(palindrom($str));
+ fvhcnpokv;j;opikfch
